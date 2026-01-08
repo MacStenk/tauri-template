@@ -1,0 +1,49 @@
+/* Onboarding Styles */
+
+#onboarding {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.onboarding-container {
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+.onboarding-container h1 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.onboarding-container .subtitle {
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+
+.step h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.step p {
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+/* Loading */
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--accent);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

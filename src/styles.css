@@ -1,0 +1,6 @@
+/* Main Stylesheet - Imports all modules */
+
+@import './styles/base.css';
+@import './styles/onboarding.css';
+@import './styles/app.css';
+@import './styles/modal.css';

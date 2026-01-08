@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tauri App</title>
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Onboarding Screen -->
+    <div id="onboarding" class="screen">
+      <div class="onboarding-container">
+        <h1>Willkommen</h1>
+        <p class="subtitle">Deine App-Beschreibung hier.</p>
+
+        <!-- Step 1: Setup -->
+        <div id="step-setup" class="step">
+          <h2>Einrichtung</h2>
+          <div class="form-group">
+            <label for="api-key">API Key</label>
+            <input type="password" id="api-key" placeholder="sk-...">
+          </div>
+          <button id="finish-setup" class="primary">Fertig</button>
+        </div>
+
+        <!-- Loading -->
+        <div id="step-loading" class="step" style="display: none;">
+          <div class="loading-spinner"></div>
+          <p>Initialisiere...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main App Screen -->
+    <div id="main-app" class="screen" style="display: none;">
+      <header>
+        <h1 id="title">App Name</h1>
+        <span id="status" class="status offline">Offline</span>
+      </header>
+
+      <main>
+        <div id="content">
+          <!-- Your main content here -->
+          <p id="welcome-message"></p>
+        </div>
+      </main>
+
+      <footer>
+        <button id="settings-btn" class="secondary">Einstellungen</button>
+      </footer>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="settings-modal" class="modal" style="display: none;">
+      <div class="modal-content">
+        <h2>Einstellungen</h2>
+        <div class="form-group">
+          <label for="settings-api-key">API Key</label>
+          <input type="password" id="settings-api-key" placeholder="sk-...">
+        </div>
+        <div class="button-row">
+          <button id="settings-cancel" class="secondary">Abbrechen</button>
+          <button id="settings-save" class="primary">Speichern</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
